@@ -78,7 +78,7 @@ document.addEventListener('DOMContentLoaded', () => {
     btn.addEventListener('click', (e) => {
       e.preventDefault();
       const phone = btn.getAttribute('data-phone') || '';
-      const text = encodeURIComponent("Ciao! Ho visto il sito di PrintZap e vorrei informazioni per attivare una prova gratuita nella mia cartoleria.");
+      const text = encodeURIComponent("Ciao! Ho visto il sito di PrintZap e vorrei attivare la prova gratuita di 30 giorni nella mia cartoleria.");
       const url = phone ? `https://wa.me/${phone}?text=${text}` : `https://wa.me/?text=${text}`;
       window.open(url, '_blank');
     });

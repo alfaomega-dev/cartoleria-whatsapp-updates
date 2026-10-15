@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PrintZap — L'Assistente di Stampa Intelligente per Cartolerie e Centri Copie</title>
+  <meta name="description" content="Ricevi, organizza e stampa automaticamente i file da WhatsApp, Telegram, Email e Bancone Wi-Fi. Zero caos, conformità GDPR totale e notifica 'Stampa Pronta' in un clic.">
+  
+  <!-- Open Graph / WhatsApp Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PrintZap — L'Assistente di Stampa per Cartolerie">
+  <meta property="og:description" content="Automatizza la ricezione e la stampa dei file dei clienti da WhatsApp, Telegram ed Email. Scopri quanto tempo puoi risparmiare ogni giorno!">
+  <meta property="og:image" content="logo.png">
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="nav-brand">
+        <img src="logo.png" alt="PrintZap Logo" class="nav-logo" onerror="this.style.display='none'">
+        <span>Print<span style="color: var(--primary-light);">Zap</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#confronto">Perché Cambiare</a></li>
+        <li><a href="#funzionalita">Caratteristiche</a></li>
+        <li><a href="#calcolatore">Risparmio</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contatti" class="btn btn-wa js-wa-contact">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67Z"/>
+          </svg>
+          Richiedi Demo
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO SECTION ================= -->
+  <header class="hero">
+    <div class="container hero-content">
+      <div class="badge badge-blue">
+        <span>⚡ Sviluppato espressamente per Cartolerie & Copisterie</span>
+      </div>
+
+      <h1 class="hero-title">
+        Ricevi, organizza e stampa i file dei clienti <br>
+        <span class="gradient-text">da WhatsApp ed Email in 1 Clic</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Basta con il Desktop invaso da allegati senza nome, clienti che sbirciano i messaggi privati degli altri e ore perse a salvare file a mano. 
+        PrintZap cataloga tutto in cartelle ordinate, rispetta la privacy GDPR e avvisa il cliente quando le stampe sono pronte.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#contatti" class="btn btn-primary js-wa-contact">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+          </svg>
+          Attiva la Prova Gratuita
+        </a>
+        <a href="#confronto" class="btn btn-secondary">
+          Scopri Come Funziona
+        </a>
+      </div>
+
+      <div class="trust-badges">
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>Nessun costo a messaggio Meta</span>
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>100% Conforme GDPR al Bancone</span>
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>Funziona con qualsiasi stampante Windows</span>
+        </div>
+      </div>
+
+      <!-- ================= INTERACTIVE DASHBOARD PREVIEW ================= -->
+      <div class="mockup-wrapper">
+        <div class="mockup-header">
+          <div class="mockup-dots">
+            <div class="mockup-dot"></div>
+            <div class="mockup-dot"></div>
+            <div class="mockup-dot"></div>
+          </div>
+          <div><strong>PrintZap Dashboard v1.1.9</strong> — Gestione Ordini Real-Time</div>
+          <div class="mockup-status">
+            <span class="status-pulse"></span>
+            <span>WhatsApp Connesso</span>
+          </div>
+        </div>
+
+        <div class="mockup-body">
+          <table class="mockup-table">
+            <thead>
+              <tr>
+                <th>CLIENTE</th>
+                <th>CANALE</th>
+                <th>DOCUMENTI</th>
+                <th>STATO</th>
+                <th style="text-align: right;">AZIONE</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="client-cell">
+                    <strong>Marco R.</strong>
+                  </div>
+                </td>
+                <td><span class="channel-pill channel-wa">WhatsApp</span></td>
+                <td>📄 Tesi_Ingegneria_Finale.pdf (142 pag.)</td>
+                <td><span class="status-badge st-new">Nuovo</span></td>
+                <td style="text-align: right;"><button class="action-btn-mini">Stampa</button></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="client-cell">
+                    <strong>Studio Legale B.</strong>
+                  </div>
+                </td>
+                <td><span class="channel-pill channel-em">Email</span></td>
+                <td>📑 Atto_Notifica_Tribunale.pdf (4 pag.)</td>
+                <td><span class="status-badge st-ready">Stampa Pronta</span></td>
+                <td style="text-align: right;"><button class="action-btn-mini">Archivia</button></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="client-cell">
+                    <strong>Elena M. (Bancone)</strong>
+                  </div>
+                </td>
+                <td><span class="channel-pill channel-bc">Wi-Fi Bancone</span></td>
+                <td>🖼️ Biglietti_Auguri_FronteRetro.jpg (2 file)</td>
+                <td><span class="status-badge st-printed">Stampato</span></td>
+                <td style="text-align: right;"><button class="action-btn-mini">Completato</button></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="client-cell">
+                    <strong>Arch. Matteo V.</strong>
+                  </div>
+                </td>
+                <td><span class="channel-pill channel-tg">Telegram</span></td>
+                <td>📐 Planimetria_Catastale_A3.pdf (1 pag.)</td>
+                <td><span class="status-badge st-new">Nuovo</span></td>
+                <td style="text-align: right;"><button class="action-btn-mini">Stampa</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ================= COMPARISON SECTION ================= -->
+  <section class="section" id="confronto">
+    <div class="container">
+      <div class="section-title-wrap">
+        <div class="badge badge-blue">Il Confronto</div>
+        <h2 class="section-title">Come lavori oggi vs Come lavorerai con PrintZap</h2>
+        <p class="section-subtitle">
+          Abbiamo analizzato i problemi reali delle cartolerie per creare la soluzione definitiva.
+        </p>
+      </div>
+
+      <div class="comparison-grid">
+        <!-- Bad side -->
+        <div class="card-comparison card-bad">
+          <div class="comparison-header">
+            <span style="font-size: 2rem;">❌</span>
+            <h3>Senza PrintZap (Il Caos Quotidiano)</h3>
+          </div>
+          <ul class="comparison-list">
+            <li class="comparison-item">
+              <svg class="icon-cross" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              <div><span>Violazione Privacy GDPR:</span> I clienti al bancone leggono sul monitor le chat private e i numeri altrui.</div>
+            </li>
+            <li class="comparison-item">
+              <svg class="icon-cross" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              <div><span>Cartella Download intasata:</span> Centinaia di file con nomi casuali scaricati a mano uno ad uno.</div>
+            </li>
+            <li class="comparison-item">
+              <svg class="icon-cross" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              <div><span>Messaggi a mano:</span> Devi prendere lo smartphone e digitare a ogni cliente che il suo lavoro è pronto.</div>
+            </li>
+            <li class="comparison-item">
+              <svg class="icon-cross" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              <div><span>Notti e weekend persi:</span> I messaggi arrivati a computer spento vanno cercati manualmente nelle chat.</div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Good side -->
+        <div class="card-comparison card-good">
+          <div class="comparison-header">
+            <span style="font-size: 2rem;">✅</span>
+            <h3>Con PrintZap (Flusso Perfetto in 1 Clic)</h3>
+          </div>
+          <ul class="comparison-list">
+            <li class="comparison-item">
+              <svg class="icon-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <div><span>Schermo 100% a prova di sguardi:</span> Numeri di telefono mascherati e nessuna chat privata mostrata a video.</div>
+            </li>
+            <li class="comparison-item">
+              <svg class="icon-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <div><span>Cartelle ordinate per data e cliente:</span> Ogni file viene catalogato automaticamente sul tuo hard disk.</div>
+            </li>
+            <li class="comparison-item">
+              <svg class="icon-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <div><span>Notifica "Stampa Pronta" automatica:</span> Un clic sulla dashboard o rispondi "stampa pronta" e il cliente riceve l'avviso.</div>
+            </li>
+            <li class="comparison-item">
+              <svg class="icon-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <div><span>Recupero Notti e Weekend (96h):</span> Accendi il PC il lunedì mattina e trovi tutti i file già organizzati.</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FEATURES SECTION ================= -->
+  <section class="section" id="funzionalita">
+    <div class="container">
+      <div class="section-title-wrap">
+        <div class="badge">Caratteristiche Esclusive</div>
+        <h2 class="section-title">Tutto quello che serve alla tua cartoleria</h2>
+        <p class="section-subtitle">
+          Non un gestionale generico, ma uno strumento laser focalizzato sul tuo flusso di stampa quotidiano.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon-box icon-box-wa">📱</div>
+          <h4>Multi-Canale Reale</h4>
+          <p>Ricevi file da WhatsApp Web, Bot Telegram, casella Email e Portale Wi-Fi del bancone in un unico cruscotto centralizzato.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box icon-box-emerald">🛡️</div>
+          <h4>Privacy GDPR a Norma</h4>
+          <p>I dati personali e i numeri di telefono sono oscurati. Puoi lasciare il monitor girato verso il cliente senza alcun rischio di sanzioni.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box icon-box-sky">⚡</div>
+          <h4>Notifica "Stampa Pronta"</h4>
+          <p>Invia la notifica di ritiro con un clic o rispondendo direttamente "stampa pronta" dallo smartphone mentre cammini in negozio.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box icon-box-amber">🌙</div>
+          <h4>Memoria Notti & Weekend</h4>
+          <p>Finestra di recupero fino a 96 ore: i file inviati la domenica o la notte vengono scaricati subito all'accensione del computer.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box icon-box-violet">📶</div>
+          <h4>QR Code Bancone Wi-Fi</h4>
+          <p>I clienti al bancone scansionano il codice QR con lo smartphone e caricano i documenti senza doverti chiedere il numero di telefono.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box icon-box-rose">💶</div>
+          <h4>Zero Canoni Meta</h4>
+          <p>Nessun abbonamento mensile obbligatorio e zero costi per ogni singolo messaggio. Funziona col tuo numero WhatsApp abituale.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CALCULATOR SECTION ================= -->
+  <section class="section" id="calcolatore">
+    <div class="container">
+      <div class="section-title-wrap">
+        <div class="badge badge-blue">Calcola il tuo Vantaggio</div>
+        <h2 class="section-title">Quanto tempo perdi ogni giorno al bancone?</h2>
+        <p class="section-subtitle">Sposta il cursore sul numero medio di file che ricevi quotidianamente dai tuoi clienti.</p>
+      </div>
+
+      <div class="calculator-box">
+        <div class="calc-label-row">
+          <label style="font-weight: 600; font-size: 1.15rem;">File ricevuti al giorno:</label>
+          <span class="calc-val-highlight"><span id="filesCountDisplay">40</span> file/giorno</span>
+        </div>
+
+        <div class="calc-slider-wrap">
+          <input type="range" min="10" max="150" step="5" value="40" class="custom-range" id="filesSlider">
+        </div>
+
+        <div class="calc-results-grid">
+          <div class="calc-result-item">
+            <div class="calc-res-num" id="timeSavedDay">1.5 ore</div>
+            <div class="calc-res-desc">Tempo risparmiato OGNI GIORNO</div>
+          </div>
+          <div class="calc-result-item">
+            <div class="calc-res-num" id="timeSavedMonth">38 ore</div>
+            <div class="calc-res-desc">Ore recuperate OGNI MESE</div>
+          </div>
+          <div class="calc-result-item">
+            <div class="calc-res-num" id="stressSaved">Elevatissimo</div>
+            <div class="calc-res-desc">Beneficio su stress ed errori</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ SECTION ================= -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-title-wrap">
+        <div class="badge">Dubbi Frequenti</div>
+        <h2 class="section-title">Domande & Risposte</h2>
+      </div>
+
+      <div class="faq-wrap">
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Devo cambiare le stampanti che ho già in negozio?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            Assolutamente no! PrintZap si interfaccia direttamente con Windows: funziona con qualsiasi stampante, fotocopiatrice, multifunzione o plotter già installato sul tuo computer (Canon, HP, Ricoh, Brother, Kyocera, ecc.).
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Devo pagare ogni mese un canone a WhatsApp o Facebook?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            No! PrintZap utilizza il protocollo WhatsApp Web standard del tuo numero aziendale. Non richiede account sviluppatore Meta e non ci sono costi a consumo per messaggio inviato.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Cosa succede se il computer del negozio è spento?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            Nessun problema: grazie alla nuova finestra intelligente di 96 ore, all'accensione del computer il mattino o il lunedì dopo il weekend, PrintZap scarica e organizza automaticamente tutti i file arrivati mentre eri chiuso.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>I file e i dati dei miei clienti vanno su qualche server esterno?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            No, la privacy è totale al 100%. Il database SQLite e tutte le cartelle con i file rimangono fisicamente ed esclusivamente all'interno dell'hard disk del tuo computer. Nessun dato viene caricato su cloud terzi.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA BANNER ================= -->
+  <div class="container" id="contatti">
+    <div class="cta-banner">
+      <h2>Pronto a dire addio al caos delle stampe?</h2>
+      <p>
+        Prova PrintZap direttamente nella tua cartoleria. Richiedi una demo personalizzata senza alcun impegno.
+      </p>
+      <a href="https://wa.me/?text=Ciao!%20Vorrei%20maggiori%20informazioni%20e%20provare%20PrintZap%20per%20la%20mia%20cartoleria." target="_blank" class="btn btn-wa js-wa-contact" style="font-size: 1.15rem; padding: 18px 36px;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67Z"/>
+        </svg>
+        Contattaci su WhatsApp per una Demo
+      </a>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="container">
+      <p style="margin-bottom: 8px;"><strong>PrintZap</strong> — Il software intelligente per la gestione delle stampe in cartoleria.</p>
+      <p style="color: var(--text-dim); font-size: 0.85rem;">© 2026 PrintZap. Tutti i diritti riservati. Compatibile con Windows 10 & 11.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

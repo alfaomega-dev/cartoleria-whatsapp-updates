@@ -169,6 +169,19 @@
         </div>
         <a href="pulsanti.html" class="btn btn-outline" style="border-color: #38bdf8; color: #38bdf8; padding: 8px 16px; font-size: 0.85rem;" data-g18n="nav_buttons">🎛️ Mappa Pulsanti</a>
         <a href="index.html" class="btn btn-outline" style="padding: 8px 16px; font-size: 0.85rem;" data-g18n="back_home">← Torna alla Home</a>
+        <a href="https://apps.microsoft.com" class="btn-ms-store btn-sm" target="_blank" rel="noopener">
+          <span class="ms-store-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+              <rect x="2" y="2" width="9.5" height="9.5" fill="#f25022"/>
+              <rect x="12.5" y="2" width="9.5" height="9.5" fill="#7fba00"/>
+              <rect x="2" y="12.5" width="9.5" height="9.5" fill="#00a4ef"/>
+              <rect x="12.5" y="12.5" width="9.5" height="9.5" fill="#ffb900"/>
+            </svg>
+          </span>
+          <span class="ms-store-text">
+            <span class="ms-store-main" style="font-size: 0.82rem;">Microsoft Store</span>
+          </span>
+        </a>
       </div>
     </div>
   </nav>
@@ -186,6 +199,49 @@
 
   <!-- ================= MAIN CONTENT STEPS ================= -->
   <main class="container" style="max-width: 1000px; padding-bottom: 80px;">
+
+    <!-- PASSO 0: COLLEGAMENTO WHATSAPP CON QR CODE -->
+    <div class="guide-step-card" id="passo-0">
+      <div class="guide-step-header">
+        <div class="guide-step-number" style="background: linear-gradient(135deg, #25D366 0%, #128C7E 100%); box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);">0</div>
+        <div>
+          <h2 class="guide-step-title" data-g18n="step0_title">Primo Avvio: Connessione WhatsApp via Scansione QR Code</h2>
+          <span style="color: var(--text-muted); font-size: 0.88rem;" data-g18n="step0_tag">Associazione sicura dello smartphone in 5 secondi (senza costi API)</span>
+        </div>
+      </div>
+
+      <div class="guide-img-wrapper">
+        <img src="guida_img/00-whatsapp-qr-code.png" alt="Scansione QR Code WhatsApp PrintZap">
+      </div>
+
+      <ul class="guide-detail-list">
+        <li>
+          <span class="icon-point">▶</span>
+          <div>
+            <strong data-g18n="step0_p1_strong">Come associare il telefono:</strong>
+            <span data-g18n="step0_p1_text">Apri WhatsApp sul tuo telefono, entra in <em>Impostazioni &gt; Dispositivi collegati</em>, tocca <em>Collega un dispositivo</em> e inquadra il QR Code mostrato a video.</span>
+          </div>
+        </li>
+        <li>
+          <span class="icon-point">▶</span>
+          <div>
+            <strong data-g18n="step0_p2_strong">Semaforo Barra Laterale:</strong>
+            <span data-g18n="step0_p2_text">L'icona dello smartphone in basso a sinistra pulsa in arancione durante l'attesa del codice e diventa verde fissa a connessione completata.</span>
+          </div>
+        </li>
+        <li>
+          <span class="icon-point">▶</span>
+          <div>
+            <strong data-g18n="step0_p3_strong">Pulsanti Aggiorna QR e Rigenera:</strong>
+            <span data-g18n="step0_p3_text">Se il codice scade o sostituisci lo smartphone aziendale, puoi richiedere un nuovo QR Code all'istante con un semplice clic.</span>
+          </div>
+        </li>
+      </ul>
+
+      <div class="callout-box callout-green" style="margin-top: 20px;">
+        <span data-g18n="step0_callout">🔒 <strong>Nessun canone WhatsApp / Meta:</strong> PrintZap si collega direttamente al tuo account WhatsApp Web ufficiale senza bisogno di costosi account sviluppatore o abbonamenti terzi.</span>
+      </div>
+    </div>
 
     <!-- PASSO 1: DASHBOARD & INDIRIZZO / PORTA 3000 -->
     <div class="guide-step-card" id="passo-1">
@@ -525,6 +581,15 @@
         guide_badge: "Guida Operativa Ufficiale",
         guide_title: "Manuale Illustrato Passo per Passo",
         guide_subtitle: "Tutte le schermate del software spiegate pulsante per pulsante: dalla ricezione del file alla stampa, fino alla notifica e alla gestione della cartella clienti.",
+        step0_title: "Primo Avvio: Connessione WhatsApp via Scansione QR Code",
+        step0_tag: "Associazione sicura dello smartphone in 5 secondi (senza costi API)",
+        step0_p1_strong: "Come associare il telefono:",
+        step0_p1_text: "Apri WhatsApp sul tuo telefono, entra in <em>Impostazioni &gt; Dispositivi collegati</em>, tocca <em>Collega un dispositivo</em> e inquadra il QR Code mostrato a video.",
+        step0_p2_strong: "Semaforo Barra Laterale:",
+        step0_p2_text: "L'icona dello smartphone in basso a sinistra pulsa in arancione durante l'attesa del codice e diventa verde fissa a connessione completata.",
+        step0_p3_strong: "Pulsanti Aggiorna QR e Rigenera:",
+        step0_p3_text: "Se il codice scade o sostituisci lo smartphone aziendale, puoi richiedere un nuovo QR Code all'istante con un semplice clic.",
+        step0_callout: "🔒 <strong>Nessun canone WhatsApp / Meta:</strong> PrintZap si collega direttamente al tuo account WhatsApp Web ufficiale senza bisogno di costosi account sviluppatore o abbonamenti terzi.",
         step1_title: "Dashboard Principale & Indirizzo Locale (Porta 3000)",
         step1_tag: "Schermata di avvio operativo e personalizzazione porta",
         step1_p1_strong: "Indirizzo Web Locale (localhost:3000):",
@@ -600,6 +665,15 @@
         guide_badge: "Official User Guide",
         guide_title: "Step-by-Step Illustrated Manual",
         guide_subtitle: "Every screen of the software explained button by button: from receiving files to printing, customer notifications, and folder organization.",
+        step0_title: "Initial Setup: WhatsApp Connection via QR Code Scan",
+        step0_tag: "Secure smartphone pairing in 5 seconds (zero API fees)",
+        step0_p1_strong: "How to pair your phone:",
+        step0_p1_text: "Open WhatsApp on your mobile phone, go to <em>Settings &gt; Linked Devices</em>, tap <em>Link a Device</em>, and point your camera at the QR code displayed on screen.",
+        step0_p2_strong: "Sidebar Status Indicator:",
+        step0_p2_text: "The phone icon in the bottom-left sidebar pulses orange while awaiting the QR code scan, and turns solid green once connected.",
+        step0_p3_strong: "Refresh & Regenerate Buttons:",
+        step0_p3_text: "If the code times out or you swap store phones, you can request a brand new QR Code instantly with a single click.",
+        step0_callout: "🔒 <strong>Zero WhatsApp / Meta Monthly Fees:</strong> PrintZap connects directly with official WhatsApp Web technology without needing expensive Meta developer accounts or third-party gateways.",
         step1_title: "Main Dashboard & Local Address (Port 3000)",
         step1_tag: "Startup screen and custom port settings",
         step1_p1_strong: "Local Web Address (localhost:3000):",

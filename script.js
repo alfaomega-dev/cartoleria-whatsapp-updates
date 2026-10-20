@@ -6,9 +6,17 @@ document.addEventListener('DOMContentLoaded', () => {
   // Current Language State (Default: 'it')
   let currentLang = localStorage.getItem('printzap_lang') || 'it';
 
+  // Helper to safely get translations dictionary
+  const getTranslations = () => {
+    if (typeof window !== 'undefined' && window.TRANSLATIONS) return window.TRANSLATIONS;
+    if (typeof TRANSLATIONS !== 'undefined') return TRANSLATIONS;
+    return null;
+  };
+
   // 1. Language Switcher Engine
   const setLanguage = (lang) => {
-    if (!window.TRANSLATIONS || !window.TRANSLATIONS[lang]) return;
+    const dict = getTranslations();
+    if (!dict || !dict[lang]) return;
     currentLang = lang;
     localStorage.setItem('printzap_lang', lang);
 
@@ -21,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const elements = document.querySelectorAll('[data-i18n]');
     elements.forEach(el => {
       const key = el.getAttribute('data-i18n');
-      const translation = window.TRANSLATIONS[lang][key];
+      const translation = dict[lang] ? dict[lang][key] : undefined;
       if (translation !== undefined) {
         // Se contiene tag HTML (es. <span> o <strong>), usiamo innerHTML
         if (translation.includes('<') && translation.includes('>')) {
@@ -121,8 +129,9 @@ document.addEventListener('DOMContentLoaded', () => {
       e.preventDefault();
       const phone = btn.getAttribute('data-phone') || '390965370621';
       const msgKey = currentLang === 'en' ? 'wa_msg' : 'wa_msg';
-      const defaultText = window.TRANSLATIONS && window.TRANSLATIONS[currentLang] 
-        ? window.TRANSLATIONS[currentLang][msgKey] 
+      const dict = getTranslations();
+      const defaultText = dict && dict[currentLang] 
+        ? dict[currentLang][msgKey] 
         : "Ciao! Vorrei maggiori informazioni su PrintZap per la mia cartoleria.";
       const text = encodeURIComponent(defaultText);
       const url = `https://wa.me/${phone}?text=${text}`;

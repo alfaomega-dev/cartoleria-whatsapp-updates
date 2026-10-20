@@ -12,14 +12,16 @@ const TRANSLATIONS = {
     nav_requirements: "Requisiti",
     nav_faq: "FAQ",
     nav_guide: "Guida Illustrata 📖",
-    nav_buttons: "Pulsanti & Icone 🎛️",
-    nav_download: "Scarica Setup (30gg Gratis)",
+    nav_buttons: "Pulsanti 🎛️",
+    nav_hub: "Manuali & Guide 📖",
+    nav_download: "Ottieni dallo Store",
 
     // Hero
     hero_badge: "⚡ 30 Giorni di Prova Gratuita Completa Senza Carta di Credito",
     hero_title: "Ricevi, organizza e stampa i file dei clienti <br><span class=\"gradient-text\">da WhatsApp ed Email in 1 Clic</span>",
     hero_subtitle: "Basta con il Desktop invaso da allegati senza nome, clienti che sbirciano i messaggi privati degli altri e ore perse a salvare file a mano. PrintZap cataloga tutto in cartelle ordinate, rispetta la privacy GDPR e avvisa il cliente quando le stampe sono pronte.",
-    hero_cta_download: "Scarica Setup per Windows (.exe)",
+    hero_cta_download: "Ottieni da Microsoft Store",
+    hero_cta_sub: "30 Giorni di Prova Gratuita",
     hero_cta_pricing: "Vedi Piani & Prezzi",
     hero_trust_meta: "Nessun costo a messaggio Meta",
     hero_trust_gdpr: "100% Conforme GDPR al Bancone",
@@ -73,6 +75,8 @@ const TRANSLATIONS = {
     feat_6_desc: "Nessun abbonamento mensile obbligatorio e zero costi per ogni singolo messaggio. Funziona col tuo numero WhatsApp abituale.",
     feat_7_title: "Download Link Cloud (Adobe, Drive...)",
     feat_7_desc: "Se il cliente invia link di Adobe Acrobat, Google Drive, Dropbox o OneDrive, PrintZap scarica direttamente il file sul tuo PC senza farti aprire il browser.",
+    feat_8_title: "Connessione QR Code in 5 Sec",
+    feat_8_desc: "Inquadra il QR Code mostrato a video con WhatsApp e sei subito operativo, senza configurazioni complesse o account sviluppatore.",
 
     // Color System Showcase
     color_badge: "Segnali Visivi Intelligenti",
@@ -171,14 +175,50 @@ const TRANSLATIONS = {
     faq_q7: "A cosa servono i diversi colori e badge (viola, giallo, scritta giacenza) che vedo a video?",
     faq_a7: "PrintZap usa un sistema di semafori visivi studiato per il caos del bancone: il **Viola Elettrico pulsante** indica che l'ordine è stampato al 100% e la notifica è stata inviata (pronto per la consegna); il **badge Giallo GIACENZA** evidenzia i documenti arrivati ieri o nei giorni scorsi non ancora ritirati; il **Giallo Intenso** segnala nuovi file inviati dal cliente dopo la prima stampa; il **Verde** indica i file freschi ancora da stampare. Tutto è pensato per lavorare veloci e a zero errori anche nelle ore di punta!",
 
+    // Visual Hub (Manuali & Flusso)
+    hub_badge: "📖 Documentazione Ufficiale Illustrata",
+    hub_title: "Scopri PrintZap nel Dettaglio: Schermata per Schermata",
+    hub_subtitle: "Due manuali pratici con screenshot reali per padroneggiare ogni automatismo: dalla ricezione alla notifica, fino a tutti i pulsanti operativi.",
+    hub_card1_tag: "📘 9 Passi (Con Scansione QR)",
+    hub_card1_title: "Guida Flusso di Lavoro al Bancone",
+    hub_card1_desc: "Segui l'intero ciclo di un ordine reale: arrivo su WhatsApp, apertura automatica in Explorer, notifica viola \"Stampa Pronta\" in 1 clic e download automatico dai link cloud Adobe/Drive.",
+    hub_card1_p1: "Ricezione protetta senza mostrare le chat al pubblico",
+    hub_card1_p2: "Codice colore Viola per ordine evaso e notificato",
+    hub_card1_p3: "Gestione etichetta gialla GIACENZA per ordini di ieri",
+    hub_card1_btn: "Leggi il Manuale Passo per Passo ➔",
+    hub_card2_tag: "🎛️ 33 Controlli & Schede",
+    hub_card2_title: "Enciclopedia Pulsanti & Schede Impostazioni",
+    hub_card2_desc: "La mappa visiva definitiva: scorciatoie della barra laterale, interruttori sonori, semafori di stato e le 6 schede avanzate di configurazione.",
+    hub_card2_p1: "Mappa completa barra laterale (WhatsApp, E-mail, Telegram, Bancone)",
+    hub_card2_p2: "Semafori intelligenti (Verde, Giallo Oro, Giallo Giacenza, Viola)",
+    hub_card2_p3: "Manuale 6 schede: QR Code Bancone, Bot Telegram, Statistiche, Log",
+    hub_card2_btn: "Esplora Tutti i Pulsanti & Icone ➔",
+
+    // Pricing Buttons
+    plan_monthly_btn: "Ottieni da Microsoft Store (30gg Gratis)",
+    plan_annual_btn: "Ottieni da Microsoft Store (30gg Gratis)",
+
     // CTA & Contact
     cta_title: "Pronto a dire addio al caos delle stampe?",
-    cta_desc: "Scarica subito PrintZap per Windows e inizia la tua prova gratuita di 30 giorni nel tuo negozio. Zero rischi, zero vincoli.",
-    cta_btn_download: "Scarica Setup Windows (.exe)",
+    cta_desc: "Scarica subito PrintZap da Microsoft Store e inizia la tua prova gratuita di 30 giorni nel tuo negozio. Zero rischi, zero vincoli.",
+    cta_btn_download: "Ottieni da Microsoft Store",
     cta_btn_wa: "Scrivici su WhatsApp (0965 370621)",
     wa_msg: "Ciao! Ho visto il sito di PrintZap e vorrei maggiori informazioni sulla prova gratuita di 30 giorni per la mia cartoleria.",
 
-    // Legal Modal & Footer
+    // Unified 4-Column Footer
+    footer_brand_desc: "L'assistente di stampa intelligente per cartolerie, copisterie e centri copie. Zero caos al bancone e conformità GDPR totale.",
+    footer_col_guides: "Manuali & Guide",
+    footer_col_product: "Prodotto & Store",
+    footer_col_support: "Assistenza & Note",
+    footer_link_step_guide: "Guida Flusso (8 Passi) 📖",
+    footer_link_buttons: "Mappa 33 Pulsanti 🎛️",
+    footer_link_pricing: "Piani & Prezzi",
+    footer_link_req: "Requisiti di Sistema",
+    footer_link_calc: "Calcolatore Risparmio",
+    footer_link_store: "Download da Microsoft Store",
+    footer_link_wa: "Assistenza WhatsApp Diretta",
+
+    // Legal Modal
     legal_btn: "Privacy Policy & Note Legali GDPR",
     legal_modal_title: "Trasparenza GDPR & Note Legali",
     legal_p1: "<strong>100% Archiviazione Locale:</strong> PrintZap è progettato secondo i principi di Privacy by Design (Regolamento UE 2016/679 - GDPR). Tutti i file ricevuti, i registri di stampa, i database SQLite e le credenziali risiedono fisicamente ed esclusivamente sul PC locale dell'utente (%APPDATA%\\PrintZap). Nessun documento viene caricato su server cloud di terze parti.",
@@ -198,14 +238,16 @@ const TRANSLATIONS = {
     nav_requirements: "Requirements",
     nav_faq: "FAQ",
     nav_guide: "Step-by-Step Guide 📖",
-    nav_buttons: "Buttons & Icons 🎛️",
-    nav_download: "Download Setup (30d Free)",
+    nav_buttons: "Buttons 🎛️",
+    nav_hub: "Manuals & Guides 📖",
+    nav_download: "Get from Store",
 
     // Hero
     hero_badge: "⚡ 30-Day Full Free Trial Without Credit Card",
     hero_title: "Receive, organize and print customer files <br><span class=\"gradient-text\">from WhatsApp & Email in 1 Click</span>",
     hero_subtitle: "No more cluttered desktops with nameless attachments, customers peeking at private messages, or hours spent saving files manually. PrintZap catalogs everything into neat folders, protects GDPR privacy, and notifies customers when prints are ready.",
-    hero_cta_download: "Download Setup for Windows (.exe)",
+    hero_cta_download: "Get from Microsoft Store",
+    hero_cta_sub: "30-Day Full Free Trial",
     hero_cta_pricing: "View Plans & Pricing",
     hero_trust_meta: "Zero Meta fees per message",
     hero_trust_gdpr: "100% Countertop GDPR Compliant",
@@ -259,6 +301,8 @@ const TRANSLATIONS = {
     feat_6_desc: "No mandatory monthly platform fees and zero per-message charges. Works with your regular WhatsApp number.",
     feat_7_title: "Cloud Link Downloader (Adobe, Drive...)",
     feat_7_desc: "When customers send Adobe Acrobat, Google Drive, Dropbox, or OneDrive links, PrintZap automatically downloads the file to your PC without opening a browser.",
+    feat_8_title: "5-Sec QR Code Pairing",
+    feat_8_desc: "Point WhatsApp at the on-screen QR Code to pair in 5 seconds. Zero complicated API setups or Meta developer accounts required.",
 
     // Color System Showcase
     color_badge: "Smart Visual Signals",
@@ -357,14 +401,50 @@ const TRANSLATIONS = {
     faq_q7: "What do the different screen colors and badges (purple, yellow, giacenza badge) mean?",
     faq_a7: "PrintZap uses a visual status system designed specifically for busy print counters: **Pulsing Electric Purple** means the order is 100% printed and the notification has been sent (ready for pickup); the **Amber GIACENZA badge** flags documents received yesterday or in past days not yet collected; **Bright Yellow** signals new files sent by the customer after your initial print; **Green** indicates fresh files waiting to be printed. Designed for high speed and zero mistakes during peak hours!",
 
+    // Visual Hub (Manuals & Guides)
+    hub_badge: "📖 Official Illustrated Documentation",
+    hub_title: "Discover PrintZap Step-by-Step",
+    hub_subtitle: "Two practical guides with real screenshots to master every workflow: from reception to printing, notifications, and all operational controls.",
+    hub_card1_tag: "📘 9 Steps (With QR Code Pairing)",
+    hub_card1_title: "Countertop Workflow Walkthrough",
+    hub_card1_desc: "Follow the complete lifecycle of a real order: WhatsApp arrival, 1-click Explorer folder opening, purple pickup notification, and auto-download from Adobe/Drive cloud links.",
+    hub_card1_p1: "Secure reception without exposing private customer chats",
+    hub_card1_p2: "Vibrant Purple visual status for completed & notified jobs",
+    hub_card1_p3: "Smart yellow UNCOLLECTED badge for previous days' prints",
+    hub_card1_btn: "Read Step-by-Step Guide ➔",
+    hub_card2_tag: "🎛️ 33 Controls & Panels",
+    hub_card2_title: "Buttons & Settings Encyclopedia",
+    hub_card2_desc: "The definitive visual map: sidebar shortcuts, sound toggles, status colors, and the 6 deep settings configuration panels.",
+    hub_card2_p1: "Complete sidebar map (WhatsApp, E-mail, Telegram, Wi-Fi Counter)",
+    hub_card2_p2: "Smart color indicators (Green, Gold, Yellow, Purple)",
+    hub_card2_p3: "6-Tab manual: Counter QR, Telegram bot, Analytics, Backup",
+    hub_card2_btn: "Explore All Buttons & Icons ➔",
+
+    // Pricing Buttons
+    plan_monthly_btn: "Get from Microsoft Store (30d Free)",
+    plan_annual_btn: "Get from Microsoft Store (30d Free)",
+
     // CTA & Contact
     cta_title: "Ready to say goodbye to printing chaos?",
-    cta_desc: "Download PrintZap for Windows now and start your 30-day free trial in your shop. Zero risk, zero commitment.",
-    cta_btn_download: "Download Windows Setup (.exe)",
+    cta_desc: "Download PrintZap from the Microsoft Store now and start your 30-day free trial in your shop. Zero risk, zero commitment.",
+    cta_btn_download: "Get from Microsoft Store",
     cta_btn_wa: "Chat with us on WhatsApp (+39 0965 370621)",
     wa_msg: "Hello! I saw the PrintZap website and would like more information about the 30-day free trial for my print shop.",
 
-    // Legal Modal & Footer
+    // Unified 4-Column Footer
+    footer_brand_desc: "Smart print workflow assistant for print shops, copy centers, and stationeries. Zero counter chaos and complete GDPR compliance.",
+    footer_col_guides: "Guides & Manuals",
+    footer_col_product: "Product & Store",
+    footer_col_support: "Support & Legal",
+    footer_link_step_guide: "Workflow Guide (8 Steps) 📖",
+    footer_link_buttons: "33 Buttons Map 🎛️",
+    footer_link_pricing: "Plans & Pricing",
+    footer_link_req: "System Requirements",
+    footer_link_calc: "Savings Calculator",
+    footer_link_store: "Download from Microsoft Store",
+    footer_link_wa: "Direct WhatsApp Support",
+
+    // Legal Modal
     legal_btn: "Privacy Policy & GDPR Legal Notes",
     legal_modal_title: "GDPR Transparency & Legal Terms",
     legal_p1: "<strong>100% Local Storage:</strong> PrintZap is designed under Privacy by Design principles (EU Regulation 2016/679 - GDPR). All received documents, print records, SQLite databases, and session credentials reside physically and solely on the user's local PC (%APPDATA%\\PrintZap). No files are uploaded to third-party cloud servers.",
@@ -375,3 +455,7 @@ const TRANSLATIONS = {
     footer_copy: "© 2026 PrintZap. All rights reserved. Compatible with Windows 10 & 11."
   }
 };
+
+if (typeof window !== 'undefined') {
+  window.TRANSLATIONS = TRANSLATIONS;
+}

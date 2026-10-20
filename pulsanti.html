@@ -406,6 +406,20 @@
           <span class="lang-divider">/</span>
           <button type="button" class="lang-btn" id="btn-lang-en" onclick="setButtonsLang('en')">🇬🇧 EN</button>
         </div>
+
+        <a href="https://apps.microsoft.com" class="btn-ms-store btn-sm" target="_blank" rel="noopener">
+          <span class="ms-store-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+              <rect x="2" y="2" width="9.5" height="9.5" fill="#f25022"/>
+              <rect x="12.5" y="2" width="9.5" height="9.5" fill="#7fba00"/>
+              <rect x="2" y="12.5" width="9.5" height="9.5" fill="#00a4ef"/>
+              <rect x="12.5" y="12.5" width="9.5" height="9.5" fill="#ffb900"/>
+            </svg>
+          </span>
+          <span class="ms-store-text">
+            <span class="ms-store-main" style="font-size: 0.82rem;">Microsoft Store</span>
+          </span>
+        </a>
       </div>
 
       <!-- FILTRI DI CATEGORIA -->
@@ -1257,6 +1271,38 @@
           </p>
         </div>
 
+        <!-- SCHEDA 0: WHATSAPP QR -->
+        <div class="detail-showcase-card">
+          <div class="detail-card-header">
+            <div>
+              <span class="btn-location-badge" style="background: rgba(37, 211, 102, 0.15); color: #25D366;">Foto Base • Connessione WhatsApp</span>
+              <h4 style="font-size: 1.35rem; color: var(--text-main); margin: 6px 0 0;" data-p18n="card_wa_title">📱 Connessione WhatsApp & Scansione QR Code</h4>
+            </div>
+            <span class="state-pill state-green" data-p18n="pill_wa_quick">Associazione Istantanea in 5 Secondi</span>
+          </div>
+          <div class="detail-preview-frame">
+            <img src="pulsanti_img/tab_dettaglio_whatsapp_qr.png" alt="Scansione QR Code WhatsApp PrintZap">
+          </div>
+          <div class="feature-list-grid">
+            <div class="feature-point-box">
+              <div class="feature-point-title">📲 Procedura Standard WhatsApp Web</div>
+              <div class="feature-point-desc" data-p18n="wa_qr_f1_desc">Apri WhatsApp sul tuo smartphone, tocca <em>Dispositivi collegati</em> e inquadra il codice QR a video. Zero password da ricordare.</div>
+            </div>
+            <div class="feature-point-box">
+              <div class="feature-point-title">⚡ Zero Canoni Meta o API a Pagamento</div>
+              <div class="feature-point-desc" data-p18n="wa_qr_f2_desc">Si collega direttamente al tuo numero aziendale esistente senza intermediari, canoni mensili o costi a consumo per messaggio.</div>
+            </div>
+            <div class="feature-point-box">
+              <div class="feature-point-title">🔄 Aggiorna QR & Rigenera Sessione</div>
+              <div class="feature-point-desc" data-p18n="wa_qr_f3_desc">Pulsanti rapidi per rinnovare il codice se scade o per cambiare smartphone del negozio in caso di sostituzione del telefono.</div>
+            </div>
+            <div class="feature-point-box">
+              <div class="feature-point-title">🚦 Semaforo di Stato (Arancione ➔ Verde)</div>
+              <div class="feature-point-desc" data-p18n="wa_qr_f4_desc">L'icona dello smartphone in basso a sinistra pulsa in arancione durante l'attesa del QR, e diventa verde fissa non appena la sessione è attiva.</div>
+            </div>
+          </div>
+        </div>
+
         <!-- SCHEDA 1: TELEGRAM -->
         <div class="detail-showcase-card">
           <div class="detail-card-header">
@@ -1653,6 +1699,12 @@
         deepdive_badge: "Guida Visiva alle Schede di Sistema",
         deepdive_title: "Tutti i Menu Interni Spiegati Funzione per Funzione",
         deepdive_subtitle: "Dalla ricezione Telegram al portale Wi-Fi con QR Code, dalla gestione temi e licenza fino al report contabile delle stampe e al backup completo.",
+        card_wa_title: "📱 Connessione WhatsApp & Scansione QR Code",
+        pill_wa_quick: "Associazione Istantanea in 5 Secondi",
+        wa_qr_f1_desc: "Apri WhatsApp sul tuo smartphone, tocca <em>Dispositivi collegati</em> e inquadra il codice QR a video. Zero password da ricordare.",
+        wa_qr_f2_desc: "Si collega direttamente al tuo numero aziendale esistente senza intermediari, canoni mensili o costi a consumo per messaggio.",
+        wa_qr_f3_desc: "Pulsanti rapidi per rinnovare il codice se scade o per cambiare smartphone del negozio in caso di sostituzione del telefono.",
+        wa_qr_f4_desc: "L'icona dello smartphone in basso a sinistra pulsa in arancione durante l'attesa del QR, e diventa verde fissa non appena la sessione è attiva.",
         card_tg_title: "✈️ Integrazione Telegram Multi-Modalità",
         pill_tg_ready: "Canale Ricezione Alternativo",
         tg_f1_desc: "Attiva o disattiva la ricezione dei documenti dal bot e fa comparire o scomparire l'icona Telegram dalla barra laterale.",
@@ -1881,6 +1933,12 @@
         deepdive_badge: "System Tabs Visual Reference",
         deepdive_title: "Every Configuration Screen Explained Feature by Feature",
         deepdive_subtitle: "From Telegram reception to the QR-Code Wi-Fi counter upload portal, theme personalization, licensing, accounting stats, and full disaster recovery.",
+        card_wa_title: "📱 WhatsApp Connection & QR Code Pairing",
+        pill_wa_quick: "Instant 5-Second Linking",
+        wa_qr_f1_desc: "Open WhatsApp on your phone, tap <em>Linked Devices</em>, and scan the on-screen QR code. Zero passwords to remember.",
+        wa_qr_f2_desc: "Connects directly to your existing business number with zero Meta fees, monthly subscriptions, or per-message charges.",
+        wa_qr_f3_desc: "Fast controls to refresh expired codes or pair a new shop phone when replacing your mobile hardware.",
+        wa_qr_f4_desc: "The phone icon in the bottom-left sidebar pulses orange while awaiting the QR scan, and turns solid green once connected.",
         card_tg_title: "✈️ Multi-Modal Telegram Integration",
         pill_tg_ready: "Alternative Intake Channel",
         tg_f1_desc: "Turns Telegram document reception ON/OFF and toggles the paper-plane icon on the left command sidebar.",

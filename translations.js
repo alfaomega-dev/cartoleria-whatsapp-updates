@@ -26,7 +26,7 @@ const TRANSLATIONS = {
     hero_trust_meta: "Nessun costo a messaggio Meta",
     hero_trust_gdpr: "100% Conforme GDPR al Bancone",
     hero_trust_printer: "Funziona con qualsiasi stampante Windows",
-    mockup_title: "PrintZap Dashboard v1.1.20 — Gestione Ordini Real-Time",
+    mockup_title: "PrintZap Dashboard v1.1.60 — Gestione Ordini Real-Time",
     mockup_status: "WhatsApp Connesso",
 
     // Comparison
@@ -81,6 +81,10 @@ const TRANSLATIONS = {
     feat_9_desc: "Nessun conflitto con registratori fiscali o gestionali di magazzino sulla porta 3000. PrintZap rileva le porte occupate e si sposta con 1 clic su qualsiasi porta libera.",
     feat_10_title: "Desktop App Standalone & Menu Start",
     feat_10_desc: "Si apre come un'applicazione Windows nativa a schermo intero senza barre URL, crea la cartella nel Menu Start e include un disinstallatore trasparente a 1 clic.",
+    feat_11_title: "Conteggio Pagine PDF Automatico",
+    feat_11_desc: "Prima ancora di aprire il file, PrintZap mostra il numero esatto di pagine su ogni scheda PDF e il totale della sessione: ideale per preventivi al volo e gestione della coda.",
+    feat_12_title: "Domande Rapide Citate sul Singolo File",
+    feat_12_desc: "Con 1 clic su F/R, Colore/BN o Cartoncino chiedi conferma su WhatsApp o Telegram citando esattamente quella foto o PDF, così il cliente sa sempre a quale file ti riferisci.",
 
     // Color System Showcase
     color_badge: "Segnali Visivi Intelligenti",
@@ -177,7 +181,7 @@ const TRANSLATIONS = {
     faq_q4: "I file e i dati dei miei clienti vanno su qualche server esterno?",
     faq_a4: "No, la privacy è totale al 100%. Il database SQLite e tutte le cartelle con i file rimangono fisicamente ed esclusivamente all'interno dell'hard disk del tuo computer. Nessun dato viene caricato su cloud terzi.",
     faq_q5: "Posso chattare con i clienti da PrintZap o devo continuare a usare WhatsApp Desktop/Web?",
-    faq_a5: "Per dialogare e inviare normali messaggi di testo con i tuoi clienti continui a utilizzare la tua consueta applicazione WhatsApp (Desktop, Web o Smartphone). PrintZap lavora in perfetta sinergia: si occupa in automatico di scaricare e catalogare i file di stampa, e ti permette di inviare la notifica ufficiale di \"Stampa Pronta\" con un singolo clic direttamente dalla sua dashboard (preservando il badge verde dei non letti su WhatsApp) oppure rispondendo 'stampa pronta' dal telefono.",
+    faq_a5: "Per dialogare e inviare normali messaggi di testo con i tuoi clienti continui a utilizzare la tua consueta applicazione WhatsApp (Desktop, Web o Smartphone). PrintZap lavora in perfetta sinergia: si occupa in automatico di scaricare e catalogare i file di stampa, ti permette di inviare domande rapide citate direttamente sul singolo file (Fronte/Retro, Colore/BN, Cartoncino) oppure la notifica ufficiale di \"Stampa Pronta\" con un clic dalla dashboard (preservando il badge verde dei non letti su WhatsApp) o rispondendo 'stampa pronta' dal telefono.",
     faq_q6: "Cosa succede se il cliente annulla un invio o cancello una chat su WhatsApp?",
     faq_a6: "PrintZap protegge sia la tua cronologia che il flusso di stampa: se il cliente usa 'Elimina per tutti' su un messaggio appena inviato, PrintZap rimuove silenziosamente l'ordine e cestina il file così non rischi di stampare documenti annullati. Se invece elimini tu una chat da WhatsApp, rimuove ordine e cartella chiudendo eventuali finestre aperte di Explorer. Al contrario, rimuovere un ordine da PrintZap NON tocca mai la chat su WhatsApp, ma cancella solo i file sul PC liberando spazio su disco.",
     faq_q7: "A cosa servono i diversi colori e badge (viola, giallo, scritta giacenza) che vedo a video?",
@@ -269,7 +273,7 @@ const TRANSLATIONS = {
     hero_trust_meta: "Zero Meta fees per message",
     hero_trust_gdpr: "100% Countertop GDPR Compliant",
     hero_trust_printer: "Works with any Windows printer",
-    mockup_title: "PrintZap Dashboard v1.1.20 — Real-Time Order Management",
+    mockup_title: "PrintZap Dashboard v1.1.60 — Real-Time Order Management",
     mockup_status: "WhatsApp Connected",
 
     // Comparison
@@ -324,6 +328,10 @@ const TRANSLATIONS = {
     feat_9_desc: "No conflicts with fiscal cash registers or store ERPs using port 3000. PrintZap auto-detects busy ports and lets you switch to any free port with 1 click.",
     feat_10_title: "Standalone Desktop App & Start Menu",
     feat_10_desc: "Opens as a distraction-free native Windows application without browser address bars, creates a clean Start Menu folder, and includes a transparent 1-click uninstaller.",
+    feat_11_title: "Automatic PDF Page Counter",
+    feat_11_desc: "Before you even open a PDF, PrintZap displays the exact page count on every file card and the session total: ideal for instant quotes and queue management.",
+    feat_12_title: "1-Click Quoted Quick Questions",
+    feat_12_desc: "Click Duplex, Color/BW, or Cardstock to ask the customer on WhatsApp or Telegram while directly quoting that specific photo or PDF, so there is never any ambiguity.",
 
     // Color System Showcase
     color_badge: "Smart Visual Signals",
@@ -420,7 +428,7 @@ const TRANSLATIONS = {
     faq_q4: "Do my customers' files or personal data go to external servers?",
     faq_a4: "No, privacy is 100% guaranteed. The SQLite database and all file folders remain physically and exclusively on your computer's hard disk. Nothing is uploaded to third-party cloud servers.",
     faq_q5: "Can I chat with customers directly inside PrintZap or should I keep using WhatsApp Desktop/Web?",
-    faq_a5: "To chat and exchange regular text messages with customers, you continue using your regular WhatsApp app (Desktop, Web, or Smartphone). PrintZap works in total synergy: it specifically automates receiving and cataloging incoming print files, and allows you to send the official \"Print Ready\" pickup notification with a single click directly from its dashboard (preserving the green unread badge on WhatsApp) or by simply replying 'print ready' from your phone.",
+    faq_a5: "To chat and exchange regular text messages with customers, you continue using your regular WhatsApp app (Desktop, Web, or Smartphone). PrintZap works in total synergy: it automates receiving and cataloging incoming print files, lets you send 1-click quick questions directly quoting a specific file (Duplex, Color/BW, Cardstock), and sends the official \"Print Ready\" pickup notification from its dashboard (preserving the green unread badge on WhatsApp) or by simply replying 'print ready' from your phone.",
     faq_q6: "What happens if a customer deletes a message or I delete a chat on WhatsApp?",
     faq_a6: "PrintZap protects both your chat history and your workflow: if a customer uses 'Delete for everyone' on WhatsApp, PrintZap silently removes the order and sends the file to the Recycle Bin so you never print canceled jobs. Deleting a chat on WhatsApp also cleans up the local customer folder (closing any open Explorer window). Conversely, deleting an order in PrintZap NEVER touches your WhatsApp conversation, freeing up PC disk space safely.",
     faq_q7: "What do the different screen colors and badges (purple, yellow, giacenza badge) mean?",

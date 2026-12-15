@@ -81,8 +81,8 @@ const TRANSLATIONS = {
     feat_9_desc: "Nessun conflitto con registratori fiscali o gestionali di magazzino sulla porta 3000. PrintZap rileva le porte occupate e si sposta con 1 clic su qualsiasi porta libera.",
     feat_10_title: "Desktop App Standalone & Menu Start",
     feat_10_desc: "Si apre come un'applicazione Windows nativa a schermo intero senza barre URL, crea la cartella nel Menu Start e include un disinstallatore trasparente a 1 clic.",
-    feat_11_title: "Pagine PDF, Anteprima & Ruota 90°",
-    feat_11_desc: "Conteggio pagine automatico su ogni PDF, badge per file duplicati o protetti da password e anteprima interna (👁️) con frecce ←/→, rotazione 90° salvata su disco e tasto Stampato.",
+    feat_11_title: "Pagine PDF, Anteprima, Ruota 90° & Effetto Scanner",
+    feat_11_desc: "Conteggio pagine PDF, badge duplicati/protetti e anteprima interna (👁️) con frecce ←/→, rotazione 90° e Effetto Scanner 1-clic (B/N e Colore) che sbianca ombre e sfondi grigi con ripristino originale.",
     feat_12_title: "Domande Rapide, Post-it & Statistiche 30g/12m",
     feat_12_desc: "Domande 1-clic citate sul singolo file (F/R, Colore/BN, Cartoncino + 4° tasto personalizzabile), post-it interno sul cliente (📌), copia rapida testo e grafici avanzati su 30 giorni, 12 mesi e pagine PDF.",
 
@@ -328,8 +328,8 @@ const TRANSLATIONS = {
     feat_9_desc: "No conflicts with fiscal cash registers or store ERPs using port 3000. PrintZap auto-detects busy ports and lets you switch to any free port with 1 click.",
     feat_10_title: "Standalone Desktop App & Start Menu",
     feat_10_desc: "Opens as a distraction-free native Windows application without browser address bars, creates a clean Start Menu folder, and includes a transparent 1-click uninstaller.",
-    feat_11_title: "PDF Pages, Preview & Rotate 90°",
-    feat_11_desc: "Automatic PDF page counter, badges for duplicate or password-protected PDFs, and built-in preview (👁️) with ←/→ arrows, 90° rotation saved straight to disk, and Mark Printed.",
+    feat_11_title: "PDF Pages, Preview, Rotate 90° & Scanner Effect",
+    feat_11_desc: "Automatic PDF page counter, duplicate/protected badges, and built-in preview (👁️) with ←/→ arrows, 90° rotation, and 1-click Scanner Effect (B/W & Color) that whitens shadows with safe original restore.",
     feat_12_title: "Quick Questions, Notes & 30d/12m Analytics",
     feat_12_desc: "1-click quoted questions per file (Duplex, Color/BW, Cardstock + customizable 4th button), customer sticky notes (📌), 1-click text copy, and interactive 30-day/12-month & PDF page analytics.",
 

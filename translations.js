@@ -81,10 +81,18 @@ const TRANSLATIONS = {
     feat_9_desc: "Nessun conflitto con registratori fiscali o gestionali di magazzino sulla porta 3000. PrintZap rileva le porte occupate e si sposta con 1 clic su qualsiasi porta libera.",
     feat_10_title: "Desktop App Standalone & Menu Start",
     feat_10_desc: "Si apre come un'applicazione Windows nativa a schermo intero senza barre URL, crea la cartella nel Menu Start e include un disinstallatore trasparente a 1 clic.",
-    feat_11_title: "Pagine PDF, Anteprima, Ruota 90° & Effetto Scanner",
-    feat_11_desc: "Conteggio pagine PDF, badge duplicati/protetti e anteprima interna (👁️) con frecce ←/→, rotazione 90° e Effetto Scanner 1-clic (B/N e Colore) che sbianca ombre e sfondi grigi con ripristino originale.",
+    feat_11_title: "Anteprima, Ritaglia & Raddrizza + Effetto Scanner",
+    feat_11_desc: "Conteggio pagine PDF, anteprima interna (👁️) con frecce ←/→, rotazione 90°, Ritaglia & Raddrizza prospettico stile CamScanner (4 angoli + lente 2.6×) ed Effetto Scanner B/N e Colore con 3 cursori live (Luminosità, Contrasto, Sbianca Sfondo) e ripristino originale.",
     feat_12_title: "Domande Rapide, Post-it & Statistiche 30g/12m",
     feat_12_desc: "Domande 1-clic citate sul singolo file (F/R, Colore/BN, Cartoncino + 4° tasto personalizzabile), post-it interno sul cliente (📌), copia rapida testo e grafici avanzati su 30 giorni, 12 mesi e pagine PDF.",
+
+    // Scanner & Crop Showcase
+    scanner_show_badge: "Novità · Scanner Pro Integrato",
+    scanner_show_title: "Ritaglia, Raddrizza e Sbianca le Foto dei Clienti in 2 Secondi",
+    scanner_show_desc: "Basta stampare foto storte di carte d'identità, ricette o documenti fotografati sul tavolo scuro sprecando metà toner. Direttamente nell'anteprima interna di PrintZap trasformi qualsiasi foto smartphone in una scansione nitida pronta stampa — 100% locale sul tuo PC.",
+    scanner_show_p1: "Ritaglia & Raddrizza prospettico stile CamScanner: rileva automaticamente i 4 angoli del foglio con lente d'ingrandimento 2.6× di precisione.",
+    scanner_show_p2: "3 cursori indipendenti in tempo reale (Luminosità, Contrasto, Sbianca Sfondo) + Reset: gestisci perfettamente sia documenti di testo sia carte d'identità con foto.",
+    scanner_show_p3: "Flusso rapido multi-foto: tasto «Salva & Prossimo →» per elaborare in sequenza 4 o più foto senza mai perdere un ritaglio, più «Apri Cartella» e ripristino originale 1-clic.",
 
     // Color System Showcase
     color_badge: "Segnali Visivi Intelligenti",
@@ -328,10 +336,18 @@ const TRANSLATIONS = {
     feat_9_desc: "No conflicts with fiscal cash registers or store ERPs using port 3000. PrintZap auto-detects busy ports and lets you switch to any free port with 1 click.",
     feat_10_title: "Standalone Desktop App & Start Menu",
     feat_10_desc: "Opens as a distraction-free native Windows application without browser address bars, creates a clean Start Menu folder, and includes a transparent 1-click uninstaller.",
-    feat_11_title: "PDF Pages, Preview, Rotate 90° & Scanner Effect",
-    feat_11_desc: "Automatic PDF page counter, duplicate/protected badges, and built-in preview (👁️) with ←/→ arrows, 90° rotation, and 1-click Scanner Effect (B/W & Color) that whitens shadows with safe original restore.",
+    feat_11_title: "Preview, Crop & Straighten + Pro Scanner",
+    feat_11_desc: "PDF page counter, built-in preview (👁️) with ←/→ arrows, 90° rotation, CamScanner-style perspective Crop & Straighten (4 corners + 2.6× loupe), and B/W & Color Scanner with 3 live sliders (Brightness, Contrast, Whiten Bg) and safe original restore.",
     feat_12_title: "Quick Questions, Notes & 30d/12m Analytics",
     feat_12_desc: "1-click quoted questions per file (Duplex, Color/BW, Cardstock + customizable 4th button), customer sticky notes (📌), 1-click text copy, and interactive 30-day/12-month & PDF page analytics.",
+
+    // Scanner & Crop Showcase
+    scanner_show_badge: "New · Built-in Pro Scanner",
+    scanner_show_title: "Crop, Straighten & Whiten Customer Photos in 2 Seconds",
+    scanner_show_desc: "Stop wasting toner printing skewed smartphone photos of ID cards, prescriptions, or documents shot on dark desks. Right inside PrintZap's preview, turn any photo into a crisp print-ready scan — 100% local on your PC.",
+    scanner_show_p1: "CamScanner-style perspective Crop & Straighten: auto-detects the 4 paper corners with a 2.6× precision magnifying loupe while dragging.",
+    scanner_show_p2: "3 independent live sliders (Brightness, Contrast, Whiten Bg) + Reset: fine-tune both pure text pages and ID cards with photos without blowing out highlights.",
+    scanner_show_p3: "Fast multi-photo workflow: 'Save & Next →' processes 4+ photos in sequence without losing edits, plus 'Open Folder' and 1-click original restore.",
 
     // Color System Showcase
     color_badge: "Smart Visual Signals",

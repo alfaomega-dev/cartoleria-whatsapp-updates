@@ -362,8 +362,8 @@
 
         <div class="feature-card">
           <div class="feature-icon-box icon-box-sky">📄</div>
-          <h4 data-i18n="feat_11_title">Anteprima, Ritaglia &amp; Raddrizza + Effetto Scanner</h4>
-          <p data-i18n="feat_11_desc">Conteggio pagine PDF, anteprima interna (👁️) con frecce ←/→, rotazione 90°, Ritaglia &amp; Raddrizza prospettico stile CamScanner (4 angoli + lente 2.6×) ed Effetto Scanner B/N e Colore con 3 cursori live (Luminosità, Contrasto, Sbianca Sfondo) e ripristino originale.</p>
+          <h4 data-i18n="feat_11_title">Scanner Studio Pro, Ritaglio, Montaggio A4 &amp; PDF</h4>
+          <p data-i18n="feat_11_desc">Miniature in griglia, anteprima full-screen (👁️) con Zoom, Ritaglia 4 Punti o Rettangolo Libero, Scanner B/N e Colore (4 cursori + Gomma Ombre + Prima/Dopo + Ctrl+Z), Montaggio Foglio A4 Fronte/Retro documenti ed export PDF 1-clic.</p>
         </div>
 
         <div class="feature-card">
@@ -373,21 +373,32 @@
         </div>
       </div>
 
-      <!-- ================= SCANNER & CROP SHOWCASE ================= -->
+      <!-- ================= SCANNER & CROP SHOWCASE (6 SCHERMATE INTERATTIVE) ================= -->
       <div class="scanner-showcase-box" id="scanner-showcase">
+        <div class="scanner-tabs-row" role="tablist" aria-label="Scanner Studio Pro">
+          <button type="button" class="scanner-tab-btn active" data-sc-tab="1" data-i18n="sc_tab_1">1. Anteprima &amp; PDF</button>
+          <button type="button" class="scanner-tab-btn" data-sc-tab="2" data-i18n="sc_tab_2">2. Taglio 4 Punti</button>
+          <button type="button" class="scanner-tab-btn" data-sc-tab="3" data-i18n="sc_tab_3">3. Rettangolo Libero</button>
+          <button type="button" class="scanner-tab-btn" data-sc-tab="4" data-i18n="sc_tab_4">4. Scanner &amp; Gomma</button>
+          <button type="button" class="scanner-tab-btn" data-sc-tab="5" data-i18n="sc_tab_5">5. Selezione Multi-Foto</button>
+          <button type="button" class="scanner-tab-btn" data-sc-tab="6" data-i18n="sc_tab_6">6. Montaggio A4</button>
+        </div>
         <div class="scanner-showcase-grid">
           <div class="scanner-showcase-media">
-            <img src="scanner-preview.jpg" alt="Anteprima Effetto Scanner e Ritaglia &amp; Raddrizza PrintZap" loading="lazy">
+            <img id="scannerShowcaseImg" src="scanner_img/01-anteprima-studio.jpg" alt="Scanner Studio Pro PrintZap" loading="lazy">
           </div>
           <div class="scanner-showcase-content">
-            <div class="badge badge-blue" data-i18n="scanner_show_badge">Novità · Scanner Pro Integrato</div>
-            <h3 data-i18n="scanner_show_title">Ritaglia, Raddrizza e Sbianca le Foto dei Clienti in 2 Secondi</h3>
-            <p data-i18n="scanner_show_desc">Basta stampare foto storte di carte d'identità, ricette o documenti fotografati sul tavolo scuro sprecando metà toner. Direttamente nell'anteprima interna di PrintZap trasformi qualsiasi foto smartphone in una scansione nitida pronta stampa — 100% locale sul tuo PC.</p>
+            <div class="badge badge-blue" data-i18n="scanner_show_badge">Novità · Scanner Studio Pro &amp; Montaggio A4</div>
+            <h3 id="scannerShowcaseTitle" data-i18n="sc_slide_1_title">Anteprima Full-Screen, Zoom &amp; Export PDF in 1 Clic</h3>
+            <p id="scannerShowcaseDesc" data-i18n="sc_slide_1_desc">Apri qualsiasi foto ricevuta da WhatsApp a tutto schermo con Zoom rotellina e pulsanti −/100%/+, Stampa diretta (Ctrl+P), Salva PDF A4 1-clic, Copia negli appunti (Ctrl+V), Ruota 90° e Ripristina Originale sempre al sicuro.</p>
             <ul class="scanner-showcase-list">
-              <li><span class="sc-bullet">✂️</span><span data-i18n="scanner_show_p1">Ritaglia &amp; Raddrizza prospettico stile CamScanner: rileva automaticamente i 4 angoli del foglio con lente d'ingrandimento 2.6× di precisione.</span></li>
-              <li><span class="sc-bullet">🎚️</span><span data-i18n="scanner_show_p2">3 cursori indipendenti in tempo reale (Luminosità, Contrasto, Sbianca Sfondo) + Reset: gestisci perfettamente sia documenti di testo sia carte d'identità con foto.</span></li>
-              <li><span class="sc-bullet">⚡</span><span data-i18n="scanner_show_p3">Flusso rapido multi-foto: tasto «Salva &amp; Prossimo →» per elaborare in sequenza 4 o più foto senza mai perdere un ritaglio, più «Apri Cartella» e ripristino originale 1-clic.</span></li>
+              <li><span class="sc-bullet">✂️</span><span data-i18n="scanner_show_p1">Doppio Ritaglio Pro: 4 Punti Prospettiva (stile CamScanner con lente 2.6× anti-ombra) oppure Rettangolo Libero a 90° con ritaglio progressivo e conferma con Invio.</span></li>
+              <li><span class="sc-bullet">🎚️</span><span data-i18n="scanner_show_p2">Scanner Studio Pro: 4 preset (Auto, Foglio, Doc/Foto, Anti-Ombra), 4 cursori live (Luminosità, Contrasto, Sbianca, Nitidezza), Gomma Ombre che salva il testo nero, Prima/Dopo e Ctrl+Z universale.</span></li>
+              <li><span class="sc-bullet">📄</span><span data-i18n="scanner_show_p3">Montaggio Foglio A4 (200 DPI): spunta 2–4 foto nella colonnina miniature a destra (es. Fronte + Retro Carta d'Identità o Tessera Sanitaria) e stampa o salva in JPG/PDF su un unico foglio A4!</span></li>
             </ul>
+            <div class="scanner-showcase-cta-row">
+              <a href="pulsanti.html#scanner-studio-pulsanti" class="btn btn-secondary" data-i18n="sc_btn_guide">🎛️ Vedi tutti i pulsanti nel dettaglio →</a>
+            </div>
           </div>
         </div>
       </div>

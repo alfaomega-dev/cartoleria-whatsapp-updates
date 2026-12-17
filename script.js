@@ -241,6 +241,44 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  // 7. Interactive Scanner Studio 6-Tab Gallery
+  const scTabBtns = document.querySelectorAll('.scanner-tab-btn[data-sc-tab]');
+  const scImg = document.getElementById('scannerShowcaseImg');
+  const scTitle = document.getElementById('scannerShowcaseTitle');
+  const scDesc = document.getElementById('scannerShowcaseDesc');
+  const SC_SLIDE_IMGS = {
+    '1': 'scanner_img/01-anteprima-studio.jpg',
+    '2': 'scanner_img/02-ritaglio-4-punti.jpg',
+    '3': 'scanner_img/03-ritaglio-rettangolo.jpg',
+    '4': 'scanner_img/04-scanner-pulizia.jpg',
+    '5': 'scanner_img/05-selezione-multi-foto.png',
+    '6': 'scanner_img/06-montaggio-a4.jpg'
+  };
+  let activeScTab = '1';
+
+  function updateScannerTab(tabId) {
+    activeScTab = tabId;
+    scTabBtns.forEach(b => b.classList.toggle('active', b.getAttribute('data-sc-tab') === tabId));
+    if (scImg && SC_SLIDE_IMGS[tabId]) {
+      scImg.src = SC_SLIDE_IMGS[tabId];
+      scImg.classList.toggle('is-portrait-rail', tabId === '5');
+    }
+    const dict = (typeof translations !== 'undefined' && (translations[currentLang] || translations.it)) || {};
+    if (scTitle) {
+      scTitle.setAttribute('data-i18n', `sc_slide_${tabId}_title`);
+      if (dict[`sc_slide_${tabId}_title`]) scTitle.textContent = dict[`sc_slide_${tabId}_title`];
+    }
+    if (scDesc) {
+      scDesc.setAttribute('data-i18n', `sc_slide_${tabId}_desc`);
+      if (dict[`sc_slide_${tabId}_desc`]) scDesc.textContent = dict[`sc_slide_${tabId}_desc`];
+    }
+  }
+
+  scTabBtns.forEach(btn => {
+    btn.addEventListener('click', () => updateScannerTab(btn.getAttribute('data-sc-tab')));
+  });
+
   // Initialize Language on Page Load
   setLanguage(currentLang);
+  updateScannerTab(activeScTab);
 });

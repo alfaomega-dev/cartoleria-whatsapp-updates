@@ -95,6 +95,7 @@ const TRANSLATIONS = {
     sc_tab_5: "5. Selezione Multi-Foto",
     sc_tab_6: "6. Montaggio A4",
     sc_tab_7: "7. Foglio da Testo",
+    sc_tab_8: "8. Migliora HD AI 4×",
     sc_slide_1_title: "Anteprima Full-Screen, Zoom & Export PDF in 1 Clic",
     sc_slide_1_desc: "Apri qualsiasi foto ricevuta da WhatsApp a tutto schermo con Zoom rotellina e pulsanti −/100%/+, Stampa diretta (Ctrl+P), Salva PDF A4 1-clic, Copia negli appunti (Ctrl+V), Ruota 90° e Ripristina Originale sempre al sicuro.",
     sc_slide_2_title: "Ritaglio Prospettico a 4 Punti (Stile CamScanner)",
@@ -109,10 +110,13 @@ const TRANSLATIONS = {
     sc_slide_6_desc: "Monta in 1 clic Fronte e Retro di Carte d'Identità, Tessere Sanitarie, Fototessere 35×45 mm (10×15 o A4 con linee di taglio) o più foto su un unico foglio A4 a 200 DPI, oppure esporta un PDF Multipagina unico!",
     sc_slide_7_title: "Foglio da Testo: Trasforma i Messaggi WhatsApp in Stampa o Word (.rtf)",
     sc_slide_7_desc: "Quando un cliente ti scrive un testo su WhatsApp (un avviso, una giustificazione, dati o una lista) clicca l'icona 🖨️ direttamente sul messaggio: modifichi il testo a sinistra, vedi l'anteprima A4 dal vivo a destra, scegli Standard, Formale o Avviso Grande e stampi subito (Ctrl+P) o salvi in formato Word (.rtf)!",
+    sc_slide_8_title: "Migliora HD & AI 4× Anti-Sgrana (Foto, Loghi & Disegni)",
+    sc_slide_8_desc: "Un cliente manda una foto minuscola o un logo sgranato da stampare grande? Clicca ✨ Migliora HD e scegli tra ⚡ HD 2× Veloce (istantaneo su ogni PC), 🚀 AI 4× Foto o 🎨 AI 4× Loghi & Disegni (motore neurale Real-ESRGAN stile Upscayl: scarica 1 volta sola al primo clic, poi gira 100% offline in pochi secondi)!",
     scanner_show_p1: "Doppio Ritaglio Pro: 4 Punti Prospettiva (stile CamScanner con lente 2.6× anti-ombra) oppure Rettangolo Libero a 90° con proporzioni rapide (Libero, A4, Tessera, 35×45) e conferma con Invio.",
     scanner_show_p2: "Scanner Studio Pro: 5 preset (Auto, Foglio, Doc/Foto, Anti-Ombra, Fotocopia adattiva), 4 cursori live, Gomma Ombre salva-testo, Batch su più foto, Prima/Dopo e Ctrl+Z / Ctrl+Y universali.",
     scanner_show_p3: "Montaggio A4, Fototessere 35×45 & PDF Multipagina: monta Fronte/Retro, fogli fototessere con linee di taglio, oppure unisci più foto in un unico PDF A4 multipagina in 1 clic!",
     scanner_show_p4: "Foglio da Testo (Stampa & Word .rtf): clicca l'icona 🖨️ su qualsiasi messaggio di testo del cliente per formattarlo in A4 (Standard, Formale, Avviso Grande) e stamparlo subito o salvarlo per Word (.rtf)!",
+    scanner_show_p5: "Migliora HD & AI 4× (Stile Upscayl): recupera foto piccole e loghi sgranati con HD 2× Veloce (istantaneo) oppure AI 4× Foto / Loghi & Disegni (Real-ESRGAN locale 100% offline dopo il primo clic)!",
     sc_btn_guide: "🎛️ Vedi tutti i pulsanti nel dettaglio →",
 
     // Color System Showcase
@@ -371,6 +375,7 @@ const TRANSLATIONS = {
     sc_tab_5: "5. Multi-Photo Rail",
     sc_tab_6: "6. A4 Montage",
     sc_tab_7: "7. Text to Sheet",
+    sc_tab_8: "8. Enhance HD AI 4×",
     sc_slide_1_title: "Full-Screen Preview, Zoom & 1-Click PDF Export",
     sc_slide_1_desc: "Open any WhatsApp photo full-screen with mouse-wheel Zoom & −/100%/+ controls, instant Print (Ctrl+P), 1-click A4 PDF export, Copy to clipboard (Ctrl+V), Rotate 90°, and safe Original Restore.",
     sc_slide_2_title: "4-Point Perspective Crop (CamScanner Style)",
@@ -385,10 +390,13 @@ const TRANSLATIONS = {
     sc_slide_6_desc: "Compose Front & Back of ID cards, 35×45 mm Passport sheets (10×15 or A4 with cut lines), or multiple photos on one 200 DPI A4 sheet in 1 click, or export a single Multi-Page A4 PDF!",
     sc_slide_7_title: "Text to Sheet: Turn WhatsApp Messages into Printable A4 or Word (.rtf)",
     sc_slide_7_desc: "When a customer texts you a notice, letter, or info on WhatsApp, click the 🖨️ icon right on the message: edit on the left, see the live A4 preview on the right, pick Standard, Formal, or Large Notice, and Print immediately (Ctrl+P) or Save for Word (.rtf)!",
+    sc_slide_8_title: "Enhance HD & AI 4× Upscaler (Photos, Logos & Art)",
+    sc_slide_8_desc: "Customer sent a tiny pixelated photo or logo to print large? Click ✨ Enhance HD and choose ⚡ Fast 2× HD (instant on any PC), 🚀 AI 4× Photo, or 🎨 AI 4× Logos & Art (Upscayl-grade Real-ESRGAN engine: one-time download on first click, then runs 100% offline in seconds)!",
     scanner_show_p1: "Dual Pro Crop: 4-Point Perspective (CamScanner style with 2.6× loupe & anti-shadow) or Free 90° Rectangle with aspect presets (Free, A4, ID Card, 35×45) and Enter confirm.",
     scanner_show_p2: "Scanner Studio Pro: 5 presets (Auto, Document, ID/Photo, Anti-Shadow, Adaptive Photocopy), 4 live sliders, text-safe Shadow Eraser, Multi-Photo Batch, Before/After, and Ctrl+Z / Ctrl+Y.",
     scanner_show_p3: "A4 Montage, 35×45 Passport Sheets & Multi-Page PDF: compose Front/Back IDs, passport sheets with cut lines, or merge multiple photos into one Multi-Page A4 PDF in 1 click!",
     scanner_show_p4: "Text to Sheet (Print & Word .rtf): click the 🖨️ icon on any customer text message to format it on A4 (Standard, Formal, Large Notice) and print immediately or save for Word (.rtf)!",
+    scanner_show_p5: "Enhance HD & AI 4× (Upscayl Engine): upscale tiny photos and pixelated logos with Fast 2× HD (instant) or AI 4× Photo / Logos & Art (local Real-ESRGAN 100% offline after first click)!",
     sc_btn_guide: "🎛️ Explore all buttons in detail →",
 
     // Color System Showcase

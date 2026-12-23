@@ -253,7 +253,8 @@ document.addEventListener('DOMContentLoaded', () => {
     '4': 'scanner_img/04-scanner-pulizia.jpg',
     '5': 'scanner_img/05-selezione-multi-foto.png',
     '6': 'scanner_img/06-montaggio-a4.jpg',
-    '7': 'scanner_img/08-foglio-da-testo.jpg'
+    '7': 'scanner_img/08-foglio-da-testo.jpg',
+    '8': 'scanner_img/09-migliora-hd-ai.png'
   };
   let activeScTab = '1';
 
